@@ -59,7 +59,7 @@
   "type": "module",
   "dependencies": {
     "@clickhouse/client": "^1.4.0",
-    "@faker-js/faker": "^9.0.3",
+    "@faker-js/faker": "^10.5.0",
     "@types/express": "^5.0.0",
     "arg": "^5.0.2",
     "better-sqlite3": "^11.5.0",
@@ -85,7 +85,7 @@
   },
   "devDependencies": {
     "@types/node": "^20.14.2",
-    "semantic-release": "^24.2.1",
+    "semantic-release": "^25.0.9",
     "semantic-release-slack-bot": "^4.0.2",
     "typescript": "^5.4.5"
   }
